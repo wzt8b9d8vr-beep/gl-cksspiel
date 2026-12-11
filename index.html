@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spielgeld-Casino – 50 Glücksspiele ohne echten Einsatz</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topbar">
+  <a href="#" class="logo">🎰 <span>Spielgeld-Casino</span></a>
+  <div class="top-right">
+    <div class="balance" id="balance" title="Dein Spielgeld">🪙 <b id="balance-val">0</b></div>
+    <button class="btn btn-gold" id="open-bank">🏦 Bank</button>
+  </div>
+</header>
+
+<div class="notice">Nur Spielgeld – kein echtes Geld, keine Einzahlung, keine Auszahlung. Reine Unterhaltung.</div>
+
+<main id="app"></main>
+
+<!-- Bank-Menü -->
+<div class="overlay" id="bank" hidden>
+  <div class="modal">
+    <button class="close" id="close-bank" aria-label="Schließen">✕</button>
+    <h2>🏦 Spielgeld-Bank</h2>
+    <p class="muted">Hol dir so viel Spielgeld, wie du willst – unbegrenzt und kostenlos.</p>
+    <div class="bank-balance">Kontostand: <b id="bank-balance">0</b></div>
+    <div class="bank-grid">
+      <button class="btn" data-add="100">+ 100</button>
+      <button class="btn" data-add="1000">+ 1.000</button>
+      <button class="btn" data-add="10000">+ 10.000</button>
+      <button class="btn" data-add="100000">+ 100.000</button>
+      <button class="btn" data-add="1000000">+ 1 Mio.</button>
+      <button class="btn" data-add="1000000000">+ 1 Mrd.</button>
+    </div>
+    <form class="bank-custom" id="bank-form">
+      <input type="number" id="bank-amount" min="0.01" step="any" placeholder="Eigener Betrag …">
+      <button class="btn btn-gold" type="submit">Gutschreiben</button>
+    </form>
+    <div class="bank-row">
+      <button class="btn btn-ghost" id="bank-double">Kontostand verdoppeln</button>
+      <button class="btn btn-ghost" id="bank-set">Auf Betrag setzen</button>
+      <button class="btn btn-danger" id="bank-reset">Alles zurücksetzen</button>
+    </div>
+    <h3>Statistik</h3>
+    <div class="stats" id="bank-stats"></div>
+  </div>
+</div>
+
+<div id="toasts"></div>
+
+<footer class="footer">
+  <p>Dies ist eine Simulation ausschließlich mit fiktivem Spielgeld. Es kann kein echtes Geld eingesetzt oder gewonnen werden.</p>
+  <p>Echtes Glücksspiel kann süchtig machen. Hilfe erhältst du z.&nbsp;B. bei der BZgA: <b>0800 1 37 27 00</b> (kostenlos &amp; anonym) oder auf check-dein-spiel.de.</p>
+</footer>
+
+<script src="js/core.js"></script>
+<script src="js/games/cards.js"></script>
+<script src="js/games/poker.js"></script>
+<script src="js/games/roulette.js"></script>
+<script src="js/games/slots.js"></script>
+<script src="js/games/dice.js"></script>
+<script src="js/games/lottery.js"></script>
+<script src="js/games/instant.js"></script>
+<script src="js/games/races.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
