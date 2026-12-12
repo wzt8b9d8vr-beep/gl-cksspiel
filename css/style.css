@@ -359,3 +359,33 @@ canvas.game-canvas { display: block; width: 100%; max-width: 760px; margin: 0 au
   .chip { width: 38px; height: 38px; font-size: .65rem; }
   .bet-row input { width: 100px; }
 }
+
+/* ---------- Party: Busfahren ---------- */
+.bf-input { padding: 8px 12px; border-radius: 10px; border: 1px solid var(--line); background: #0d1813; color: var(--text); font-size: 16px; }
+.bf-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.bf-chip { display: inline-flex; align-items: center; gap: 6px; background: #24392f; border: 1px solid #355446; border-radius: 999px; padding: 6px 6px 6px 14px; cursor: pointer; font-weight: 600; }
+.bf-chip.cur { border-color: var(--gold); background: #3b5446; }
+.bf-chip small { color: var(--muted); font-weight: 500; }
+.bf-chip button { background: rgba(0,0,0,.3); border: none; color: var(--text); border-radius: 50%; width: 26px; height: 26px; }
+.bf-driver { font-size: 1.1rem; margin-bottom: 12px; }
+.bf-slots { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+.bf-slot { display: flex; flex-direction: column; align-items: center; gap: 4px; font-weight: 700; color: #cfe8da; }
+.bf-slot.active .card { box-shadow: 0 0 0 3px var(--gold), 0 6px 14px rgba(0,0,0,.5); }
+.card.xl { width: 96px; height: 138px; }
+.card.xl .cs { font-size: 3rem; }
+.card.xl .cr, .card.xl .cr2 { font-size: 1.25rem; }
+.card.bad { box-shadow: 0 0 0 4px var(--red), 0 3px 10px rgba(0,0,0,.45); }
+.bf-question { font-size: clamp(1.2rem, 3vw, 1.6rem); font-weight: 800; margin: 18px 0 10px; min-height: 1.4em; }
+.bf-answers .btn { min-width: 130px; }
+.bf-answers .bf-red { color: #ff6b6b; }
+.bf-answers .btn[data-v="♠"], .bf-answers .btn[data-v="♥"], .bf-answers .btn[data-v="♦"], .bf-answers .btn[data-v="♣"] { font-size: 2rem; min-width: 80px; padding: 6px 18px; }
+.bf-result { min-height: 1.6em; font-size: 1.25rem; font-weight: 700; margin-top: 14px; }
+.bf-result.win { color: var(--green); }
+.bf-result.lose { color: #ff7b81; }
+@media (max-width: 560px) {
+  .card.xl { width: 62px; height: 90px; }
+  .card.xl .cs { font-size: 2rem; }
+  .card.xl .cr, .card.xl .cr2 { font-size: .9rem; }
+  .bf-slots { gap: 6px; flex-wrap: nowrap; }
+  .bf-answers .btn { min-width: 0; flex: 1 1 40%; }
+}

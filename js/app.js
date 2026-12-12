@@ -1,6 +1,6 @@
 'use strict';
 /* Router + Startseite */
-const CATS = ['Alle', 'Karten', 'Poker', 'Roulette', 'Slots', 'Würfel', 'Lotterie', 'Instant', 'Wetten'];
+const CATS = ['Alle', 'Karten', 'Poker', 'Roulette', 'Slots', 'Würfel', 'Lotterie', 'Instant', 'Wetten', 'Party'];
 let currentCtx = null;
 let homeState = { q: '', cat: 'Alle' };
 
@@ -11,6 +11,7 @@ function renderHome(app) {
       <h1>Die 50 bekanntesten Glücksspiele</h1>
       <p>Spiele Roulette, Blackjack, Poker, Slots, Lotto, Crash &amp; Co. – ausschließlich mit Spielgeld.
       Geld ausgegangen? Öffne einfach die <a href="#" id="hero-bank">🏦 Bank</a> und hol dir so viel du willst.</p>
+      <a class="btn btn-gold" href="#busfahren" style="display:inline-block;margin-top:14px">🚌 Party-Modus: Busfahren &amp; digitales Kartendeck</a>
     </section>
     <div class="filters">
       <input type="search" placeholder="Spiel suchen …" value="${homeState.q}">
@@ -28,7 +29,7 @@ function renderHome(app) {
       if (homeState.cat !== 'Alle' && g.cat !== homeState.cat) return;
       if (q && !(g.name + ' ' + g.desc + ' ' + g.cat).toLowerCase().includes(q)) return;
       grid.appendChild(h(`<a class="tile" href="#${g.id}">
-        <span class="rank">#${i + 1}</span>
+        <span class="rank">${g.party ? '🎉 Party' : '#' + (i + 1)}</span>
         <span class="icon">${g.icon}</span>
         <span class="cat">${g.cat}</span>
         <h3>${g.name}</h3>

@@ -15,6 +15,8 @@ python3 -m http.server 8000
 feste Beträge, ein eigener Betrag, Verdoppeln, auf einen Betrag setzen oder alles zurücksetzen. Kontostand und Statistik bleiben im Browser gespeichert (localStorage).
 
 ## Spiele
+**Party-Modus:** Busfahren (Trinkspiel, ohne Spielgeld) mit Spielerliste und Schluck-Zähler, dazu ein digitales Kartendeck (52/36/32 Karten, optional Joker) für jedes andere Kartenspiel.
+
 Roulette (Europäisch, Amerikanisch, Französisch, Mini), Blackjack, Baccarat, Video Poker (Jacks or Better, Deuces Wild),
 Three Card Poker, Caribbean Stud, Casino Hold'em, Ultimate Texas Hold'em, Let It Ride, Teen Patti, Casino War, Dragon Tiger,
 Hi-Lo, Red Dog, Andar Bahar, Rot oder Schwarz, 5 Spielautomaten (inkl. progressivem Jackpot), Glücksrad, Keno, Lotto 6 aus 49,
